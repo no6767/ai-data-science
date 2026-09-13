@@ -1,0 +1,1 @@
+My project idea is to use data science to see what causes bad air quality. For this data I could have different US locations check the air quality and identify which places and what time of year the air quality is the worst. This is important because bad air quality has strong negative impacts on everybody.
