@@ -1,1 +1,1 @@
-My project idea is to compare the levels of PM 2.5 in several cities across the United States. I want to investigate which cities have higher and lower concentrations of PM 2.5. This topic is important because PM 2.5 can be very harmful to human health and comparing the different cities levels of PM 2.5 can show different air qualities and environmental risks. I will use data from OpenAQ for the PM 2.5 with timestamped dates, location, amount, and any other useful information.
+My project idea is to determine the future tons of PM 2.5 in New York City using the data
